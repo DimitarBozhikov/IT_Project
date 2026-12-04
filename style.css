@@ -67,7 +67,7 @@ button:hover {
 .search:focus-within {
     border-color: #58a6ff;
 }
-nav {
+.nav {
     display: flex;
     gap: 16px;
     background-color: #010409;
@@ -75,7 +75,7 @@ nav {
     padding: 0 16px;
     align-items: center;
 }
-nav a {
+.nav a {
     display: flex;
     align-items: center;
     gap: 8px;
@@ -85,12 +85,12 @@ nav a {
     padding: 8px;
     border-bottom: 2px solid transparent;
 }
-nav a.active {
+.nav a.active {
     border-bottom: 2px solid #f78166;
     font-weight: bold;
     text-decoration: none;
 }
-nav img {
+.nav img {
     width: 16px;
     height: 16px;
     filter: invert(1);
@@ -126,4 +126,70 @@ nav img {
     display: flex;
     align-items: center;
     gap: 8px;
+}
+.main {
+    display: grid;
+    grid-template-columns: 296px 1fr;
+    gap: 24px;
+    max-width: 1216px;
+    margin: 40px auto;
+    padding: 0 16px;
+}
+.profile-picture {
+    width: 100%;
+    border-radius: 50%;
+    border: 2px solid #30363d;
+}
+.profile h2 {
+    font-size: 24px;
+    margin: 16px 0 0;
+}
+.profile p {
+    font-size: 20px;
+    color: #9198a1;
+    margin: 0 0 16px;
+}
+.profile button {
+    width: 100%;
+    font-size: 14px;
+}
+.repositories {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+    margin-bottom: 40px;
+}
+.repo {
+    border: 1px solid #30363d;
+    border-radius: 6px;
+    padding: 16px;
+    min-height: 98px;
+}
+.repo-title {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.repo a {
+    color: #58a6ff;
+    font-weight: bold;
+    text-decoration: none;
+}
+.repo p{
+    color: #9198a1;
+    font-size: 12px;
+}
+.repo p:not(.ignore) {
+    color: #9198a1;
+    font-size: 16px;
+}
+.visibility {
+    border: 1px solid #30363d;
+    border-radius: 20px;
+    padding: 1px 7px;
+    font-size: 12px;
+    color: #9198a1;
+}
+p .css{
+    color:purple
 }
