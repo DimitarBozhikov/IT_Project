@@ -160,10 +160,12 @@ button:hover {
     margin-bottom: 40px;
 }
 .repo {
+    display: flex;
+    flex-direction: column;
     border: 1px solid #30363d;
     border-radius: 6px;
     padding: 16px;
-    min-height: 98px;
+    min-height: 100px;
 }
 .repo-title {
     display: flex;
@@ -175,13 +177,8 @@ button:hover {
     font-weight: bold;
     text-decoration: none;
 }
-.repo p{
-    color: #9198a1;
-    font-size: 12px;
-}
-.repo p:not(.ignore) {
-    color: #9198a1;
-    font-size: 16px;
+.repo a:hover {
+    text-decoration: underline;
 }
 .visibility {
     border: 1px solid #30363d;
@@ -190,6 +187,27 @@ button:hover {
     font-size: 12px;
     color: #9198a1;
 }
-p .css{
-    color:purple
+.description {
+    color: #9198a1;
+    font-size: 12px;
+    margin: 8px 0 16px;
+}
+.language {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    color: #9198a1;
+    font-size: 12px;
+    margin: auto 0 0;
+}
+.dot {
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+}
+.c {
+    background-color: #555555;
+}
+.css {
+    background-color: #663399;
 }
