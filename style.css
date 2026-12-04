@@ -102,14 +102,16 @@ nav img {
     border-radius: 50%;
 }
 .icon-button {
-    background-color: #21262d;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #010409;
     border: 1px solid #30363d;
     border-radius: 6px;
     width: 32px;
     height: 32px;
+    padding: 0;
     cursor: pointer;
-    align-items: center;
-    justify-content: center;
 }
 .icon {
     width: 16px;
