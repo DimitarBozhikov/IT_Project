@@ -25,7 +25,7 @@ header{
     gap: 12px;
     padding: 12px;
 }
-button {
+button:not(.profile-icon) {
     background-color: #21262d;
     color: #e6edf3;
     border: 1px solid #30363d;
@@ -33,7 +33,7 @@ button {
     padding: 8px 12px;
     cursor: pointer;
 }
-button:hover {
+button:hover:not(.profile-icon){
     background-color: #30363d;
 }
 .search {
@@ -210,4 +210,159 @@ button:hover {
 }
 .css {
     background-color: #663399;
+}
+.contributions {
+    border: 1px solid #30363d;
+    border-radius: 6px;
+    padding: 16px;
+    overflow-x: auto;
+}
+
+.calendar {
+    width: 725px;
+}
+
+.months {
+    display: grid;
+    grid-template-columns: repeat(12, 1fr);
+    margin-left: 36px;
+    margin-bottom: 8px;
+    font-size: 12px;
+}
+
+.calendar-row {
+    display: flex;
+    gap: 8px;
+}
+
+.weekdays {
+    display: flex;
+    flex-direction: column;
+    width: 28px;
+    padding-top: 13px;
+    font-size: 12px;
+}
+
+.weekdays span {
+    height: 26px;
+    line-height: 13px;
+}
+
+.graph {
+    width: 689px;
+    height: 91px;
+    background-color: #21262d;
+    background-image:
+        repeating-linear-gradient(
+            90deg,
+            transparent 0 10px,
+            #0d1117 10px 13px
+        ),
+        repeating-linear-gradient(
+            0deg,
+            transparent 0 10px,
+            #0d1117 10px 13px
+        );
+}
+.graph-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-left: 36px;
+    margin-top: 8px;
+    font-size: 12px;
+    color: #9198a1;
+}
+.graph-footer a {
+    color: #9198a1;
+    text-decoration: none;
+}
+.graph-footer a:hover {
+    color: #58a6ff;
+}
+.legend {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+}
+.legend div {
+    width: 10px;
+    height: 10px;
+    border-radius: 2px;
+}
+.level0 {
+    background-color: #21262d;
+}
+.level1 {
+    background-color: #0e4429;
+}
+.level2 {
+    background-color: #006d32;
+}
+.level3 {
+    background-color: #26a641;
+}
+.level4 {
+    background-color: #39d353;
+}
+.activity-month {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    font-size: 12px;
+    font-weight: bold;
+    margin: 24px 8px;
+}
+.activity-month hr {
+    width: 100%;
+    border: none;
+    border-top: 1px solid #30363d;
+}
+.activity-month span {
+    white-space: nowrap;
+}
+.no-activity {
+    text-align: center;
+    color: #9198a1;
+    margin: 30px 0;
+}
+.show-activity {
+    width: 100%;
+    background-color: #0d1117;
+    color: #58a6ff;
+    font-size: 12px;
+    font-weight: bold;
+    padding: 12px;
+}
+.profile-guide {
+    color: #9198a1;
+    font-size: 12px;
+    margin-top: 28px;
+}
+.profile-guide a {
+    color: #58a6ff;
+}
+.footer {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 16px;
+    padding: 48px 16px;
+    color: #9198a1;
+    font-size: 12px;
+}
+.footer img {
+    width: 24px;
+    height: 24px;
+    filter: invert(1);
+    opacity: 0.6;
+}
+.footer a {
+    color: #9198a1;
+    text-decoration: none;
+}
+.footer a:hover {
+    color: #58a6ff;
+    text-decoration: underline;
 }
