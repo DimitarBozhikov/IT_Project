@@ -366,3 +366,15 @@ button:hover{
     color: #58a6ff;
     text-decoration: underline;
 }
+.profile-button {
+    width: 32px;
+    height: 32px;
+    padding: 0;
+    border: none;
+    background: transparent;
+    border-radius: 50%;
+    flex-shrink: 0;
+}
+.profile-button:hover {
+    background: transparent;
+}
