@@ -25,7 +25,7 @@ header{
     gap: 12px;
     padding: 12px;
 }
-button:not(.profile-icon) {
+button{
     background-color: #21262d;
     color: #e6edf3;
     border: 1px solid #30363d;
@@ -33,7 +33,7 @@ button:not(.profile-icon) {
     padding: 8px 12px;
     cursor: pointer;
 }
-button:hover:not(.profile-icon){
+button:hover{
     background-color: #30363d;
 }
 .search {
